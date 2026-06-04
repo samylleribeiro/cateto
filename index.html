@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Catetos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button> 
+
+    <h1>Calculadora de Catetos</h1>
+
+        <label for="a">Hipotenusa:</label>
+        <input type="text" inputmode="numeric" id="a" placeholder="Valor da hipotenusa">
+        <br><br>
+        <label for="b">Cateto Conhecido:</label>
+        <input type="text" inputmode="numeric" id="b" placeholder="Valor do cateto conhecido">
+        <br><br>
+
+        <button onclick="calcularCateto()">Calcular Cateto</button>
+        <button class="btn-limpar" onclick="limpar()">Limpar 🔄</button>
+    
+    <div class="container-resultado">
+    <h2 id="resultado"></h2>
+    </div>    
+       
+    <script src="script.js"></script>
+</body>
+</html>
