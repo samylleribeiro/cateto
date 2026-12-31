@@ -5,6 +5,7 @@ if (catetoSalvo) {
     document.getElementById("resultado").innerHTML = catetoSalvo;
     // Garante que a caixinha branca aparece se houver histórico salvo
     document.querySelector('.container-resultado').style.display = 'block';
+    document.querySelector('.btn-limpar').style.display = 'inline-block';
 }
 let modoSalvo = localStorage.getItem("modoEscuro");
 if (modoSalvo === "ativado") {
