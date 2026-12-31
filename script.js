@@ -42,6 +42,8 @@ function calcularCateto() {
         
         // A caixinha aparece no resultado
         document.querySelector('.container-resultado').style.display = 'block';
+       // mostra o botão de limpar
+        document.querySelector('.btn-limpar').style.display = 'inline-block';
         // Foca o cursor no primeiro campo para facilitar a correção
         document.getElementById('a').focus(); 
         return; // Para o código aqui se houver erro
@@ -60,6 +62,8 @@ function calcularCateto() {
         
         // A caixinha aparece no resultado
         document.querySelector('.container-resultado').style.display = 'block';
+        // mostra o botão de limpar
+        document.querySelector('.btn-limpar').style.display = 'inline-block';
         // Foca o cursor no primeiro campo para facilitar a correção
         document.getElementById('a').focus(); 
         return; // Para o código aqui se houver erro
@@ -82,6 +86,8 @@ function calcularCateto() {
 
     // Caixinha branca aparece para mostrar o resultado de sucesso
     document.querySelector('.container-resultado').style.display = 'block';
+     // mostra o botão de limpar
+    document.querySelector('.btn-limpar').style.display = 'inline-block';
 }
 
 // Função de limpar campos
@@ -96,6 +102,7 @@ function limpar() {
    localStorage.removeItem("ultimoCateto");
    document.getElementById('a').focus();
    document.querySelector('.container-resultado').style.display = 'none'; // Esconde caixinha branca
+   document.querySelector('.btn-limpar').style.display = 'none';          // Esconde o botão de limpar
 }
 
 // Função de modo noturno
